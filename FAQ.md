@@ -1,4 +1,4 @@
-# Radar STATS – Preguntas Frecuentes
+# Preguntas Frecuentes
 
 _Web no oficial ligada al proyecto Radar STATS._ 
  
