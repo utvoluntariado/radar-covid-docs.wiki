@@ -20,6 +20,7 @@ No se puede instalar en:
 - Cualquier móvil de otros fabricantes que no tengan Google Play.
 
 | Estado | Actualización | Fuentes |
+| --- | --- | --- |
 | Aprobado | 06/10/2020 | [Xataka](https://www.xataka.com/basics/que-moviles-puedes-no-puedes-instalar-app-radar-covid), [App Store](https://apps.apple.com/es/app/radar-covid/id1520443509), [SEDIA (Twitter)](https://twitter.com/SEDIAgob/status/1295277894424551424) |
  
 ### Equipo
