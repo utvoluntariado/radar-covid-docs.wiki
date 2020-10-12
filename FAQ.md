@@ -4,7 +4,7 @@ _Web no oficial ligada al proyecto Radar STATS._
  
 ### Objeto
 
-Dar respuesta a las consultas que se formulan sobre la app Radar COVID tanto sobre su funcionamiento cómo su arquitectura más técnica. Va dirigida a las personas que no encuentan información oficial suficiente. Responde también a la información estadística del Radar STATS.
+Dar respuesta a las consultas que se formulan sobre la app Radar COVID tanto sobre su funcionamiento cómo su arquitectura más técnica. Va dirigida a las personas que no encuentan información oficial suficiente. Responde también a preguntas sobre el proyecto Radar STATS.
 
 ### Preguntas Frecuentes
 
