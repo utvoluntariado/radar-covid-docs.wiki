@@ -23,7 +23,13 @@ No se puede instalar en:
 | --- | --- | --- |
 | Aprobado | 06/10/2020 | [Xataka](https://www.xataka.com/basics/que-moviles-puedes-no-puedes-instalar-app-radar-covid), [App Store](https://apps.apple.com/es/app/radar-covid/id1520443509), [SEDIA (Twitter)](https://twitter.com/SEDIAgob/status/1295277894424551424) |
  
+ #### 002. …
+
+…
+ 
 ### Equipo
+
+El equipo que mantiene esta página:
  
 - Juan Arana Pérez (@jaranper)  
 - Jorge J. Ramos Garnero (@YoryoBass)  
@@ -32,4 +38,4 @@ No se puede instalar en:
 ### Versión
 
 Versión: 0.39
-Fecha actualización: 10/10/2020 01:30
+Fecha actualización: 12/10/2020
