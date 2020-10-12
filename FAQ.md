@@ -37,5 +37,5 @@ El equipo que mantiene esta página:
 
 ### Versión
 
-Versión: 0.39
-Fecha actualización: 12/10/2020
+- Versión: 0.39
+- Fecha actualización: 12/10/2020
