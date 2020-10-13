@@ -1,4 +1,3 @@
-# Radar STATS – Wiki
+# Radar COVID – Open-source Wiki
 
-- [FAQ (Spanish)](/Radar-STATS/Radar-STATS-Documentation/wiki/FAQ-(Spanish))
-- [Privacy Policy](/Radar-STATS/Radar-STATS-Documentation/wiki/Privacy-Policy)
+- [FAQ (Spanish)](/Radar-STATS/radar-covid-documentation/wiki/FAQ-(Spanish))
