@@ -1,6 +1,6 @@
 # Preguntas Frecuentes
 
-_Web no oficial ligada al proyecto Radar STATS._ 
+_Web no oficial._ 
  
 ### Objeto
 
